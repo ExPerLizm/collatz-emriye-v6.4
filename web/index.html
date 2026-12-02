@@ -27,455 +27,105 @@
       color: var(--text);
       line-height: 1.65;
     }
-    .wrap {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 24px 18px 48px;
-    }
-    /* Top Bar */
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 18px 48px; }
     .topbar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
-      padding: 14px 20px;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      margin-bottom: 22px;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 14px; padding: 14px 20px; background: var(--panel); border: 1px solid var(--border);
+      border-radius: 12px; margin-bottom: 22px;
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-      font-size: 1.05rem;
-    }
-    .brand-dot {
-      width: 11px;
-      height: 11px;
-      border-radius: 50%;
-      background: var(--ok);
-      box-shadow: 0 0 12px var(--ok);
-    }
-    .lang-switch {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: 0.02em; font-size: 1.05rem; }
+    .brand-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 12px var(--ok); }
+    .lang-switch { display: flex; gap: 6px; flex-wrap: wrap; }
     .lang-btn {
-      background: var(--panel-2);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: 7px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s;
+      background: var(--panel-2); color: var(--muted); border: 1px solid var(--border);
+      padding: 6px 12px; border-radius: 7px; font-size: 0.82rem; font-weight: 700; cursor: pointer; transition: all 0.2s;
     }
-    .lang-btn.active, .lang-btn:hover {
-      background: rgba(56, 189, 248, 0.16);
-      border-color: var(--accent);
-      color: #fff;
-    }
-    /* Hero */
+    .lang-btn.active, .lang-btn:hover { background: rgba(56, 189, 248, 0.16); border-color: var(--accent); color: #fff; }
     .hero {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 28px;
-      margin-bottom: 22px;
-      box-shadow: 0 16px 40px rgba(0,0,0,0.35);
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+      padding: 28px; margin-bottom: 22px; box-shadow: 0 16px 40px rgba(0,0,0,0.35);
     }
     .hero-kicker {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: var(--accent);
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      padding: 4px 11px;
-      border-radius: 999px;
-      margin-bottom: 10px;
+      display: inline-block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.07em; color: var(--accent); background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3); padding: 4px 11px; border-radius: 999px; margin-bottom: 10px;
     }
-    .hero h1 {
-      margin: 0 0 10px 0;
-      font-size: 1.85rem;
-      line-height: 1.25;
-    }
-    .hero p {
-      margin: 0 0 16px 0;
-      color: var(--muted);
-      max-width: 860px;
-    }
-    .status-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .st-badge {
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 8px;
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-    }
+    .hero h1 { margin: 0 0 10px 0; font-size: 1.85rem; line-height: 1.25; }
+    .hero p { margin: 0 0 16px 0; color: var(--muted); max-width: 860px; }
+    .status-strip { display: flex; flex-wrap: wrap; gap: 10px; }
+    .st-badge { font-size: 0.82rem; font-weight: 600; padding: 6px 12px; border-radius: 8px; background: var(--panel-2); border: 1px solid var(--border); }
     .st-badge.ok { border-color: rgba(34, 197, 94, 0.4); color: #86efac; }
     .st-badge.info { border-color: rgba(56, 189, 248, 0.4); color: #7dd3fc; }
-    /* Section */
-    .section {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 24px;
-      margin-bottom: 22px;
-    }
-    .section h2 {
-      margin: 0 0 8px 0;
-      font-size: 1.28rem;
-      color: #fff;
-    }
-    .section-desc {
-      margin: 0 0 18px 0;
-      color: var(--muted);
-      font-size: 0.94rem;
-    }
-    /* Claim Box */
-    .claim-box {
-      background: var(--panel-2);
-      border-left: 4px solid var(--ok);
-      padding: 15px 18px;
-      border-radius: 8px;
-      margin-bottom: 18px;
-      transition: border-color 0.25s;
-    }
+    .section { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin-bottom: 22px; }
+    .section h2 { margin: 0 0 8px 0; font-size: 1.28rem; color: #fff; }
+    .section-desc { margin: 0 0 18px 0; color: var(--muted); font-size: 0.94rem; }
+    .claim-box { background: var(--panel-2); border-left: 4px solid var(--ok); padding: 15px 18px; border-radius: 8px; margin-bottom: 18px; transition: border-color 0.25s; }
     .claim-box.degraded { border-left-color: var(--warn); }
     .claim-box.broken { border-left-color: var(--danger); }
-    .claim-status {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-    .claim-text {
-      font-size: 1.04rem;
-      font-weight: 600;
-    }
-    /* Condition Pills */
-    .pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-bottom: 20px;
-    }
+    .claim-status { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+    .claim-text { font-size: 1.04rem; font-weight: 600; }
+    .pills { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 20px; }
     .pill {
-      background: var(--panel-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 9px 13px;
-      font-size: 0.87rem;
-      font-weight: 600;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      transition: all 0.18s;
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border); border-radius: 8px;
+      padding: 9px 13px; font-size: 0.87rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 8px; transition: all 0.18s;
     }
     .pill:hover { border-color: var(--accent); transform: translateY(-1px); }
-    .pill.active {
-      background: rgba(56, 189, 248, 0.17);
-      border-color: var(--accent);
-    }
-    .pill .dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--ok);
-    }
+    .pill.active { background: rgba(56, 189, 248, 0.17); border-color: var(--accent); }
+    .pill .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--ok); }
     .pill.open .dot { background: var(--warn); }
-    /* Grid */
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 18px;
-    }
-    @media (max-width: 860px) {
-      .grid-2 { grid-template-columns: 1fr; }
-    }
-    .card {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 18px;
-    }
-    .card h3 {
-      margin: 0 0 10px 0;
-      font-size: 1.05rem;
-      color: var(--accent);
-    }
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-    .tag {
-      font-size: 0.8rem;
-      background: rgba(255,255,255,0.06);
-      color: var(--muted);
-      padding: 3px 9px;
-      border-radius: 6px;
-    }
+    .grid-2 { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 18px; }
+    @media (max-width: 860px) { .grid-2 { grid-template-columns: 1fr; } }
+    .card { background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
+    .card h3 { margin: 0 0 10px 0; font-size: 1.05rem; color: var(--accent); }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .tag { font-size: 0.8rem; background: rgba(255,255,255,0.06); color: var(--muted); padding: 3px 9px; border-radius: 6px; }
     .tag strong { color: var(--text); }
-    .diff-box {
-      margin-top: 12px;
-      padding: 12px 14px;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      background: rgba(239, 68, 68, 0.09);
-      border: 1px solid rgba(239, 68, 68, 0.3);
-    }
-    .diff-box.ok-mode {
-      background: rgba(34, 197, 94, 0.09);
-      border-color: rgba(34, 197, 94, 0.3);
-    }
-    /* Simulator */
-    .sim-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
-      align-items: center;
-    }
-    .sim-bar input {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 7px 10px;
-      border-radius: 7px;
-      width: 115px;
-      font-weight: 700;
-    }
-    .btn {
-      background: var(--accent);
-      color: #06111f;
-      border: none;
-      padding: 7px 13px;
-      border-radius: 7px;
-      font-weight: 700;
-      font-size: 0.85rem;
-      cursor: pointer;
-    }
-    .btn.sec {
-      background: var(--panel-3);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-    canvas {
-      width: 100%;
-      height: 215px;
-      background: #070a11;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      display: block;
-    }
-    .metrics {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin-top: 10px;
-    }
-    .metric {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      padding: 8px 10px;
-    }
-    .metric span {
-      display: block;
-      font-size: 0.74rem;
-      color: var(--muted);
-    }
+    .diff-box { margin-top: 12px; padding: 12px 14px; border-radius: 8px; font-size: 0.9rem; background: rgba(239, 68, 68, 0.09); border: 1px solid rgba(239, 68, 68, 0.3); }
+    .diff-box.ok-mode { background: rgba(34, 197, 94, 0.09); border-color: rgba(34, 197, 94, 0.3); }
+    .sim-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; align-items: center; }
+    .sim-bar input { background: var(--bg); border: 1px solid var(--border); color: var(--text); padding: 7px 10px; border-radius: 7px; width: 115px; font-weight: 700; }
+    .btn { background: var(--accent); color: #06111f; border: none; padding: 7px 13px; border-radius: 7px; font-weight: 700; font-size: 0.85rem; cursor: pointer; }
+    .btn.sec { background: var(--panel-3); color: var(--text); border: 1px solid var(--border); }
+    canvas { width: 100%; height: 215px; background: #070a11; border: 1px solid var(--border); border-radius: 8px; display: block; }
+    .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+    .metric { background: var(--bg); border: 1px solid var(--border); border-radius: 7px; padding: 8px 10px; }
+    .metric span { display: block; font-size: 0.74rem; color: var(--muted); }
     .metric strong { font-size: 0.95rem; }
-    /* L6-A Live Certificate Table */
-    .l6a-header-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 8px;
-    }
+    .l6a-header-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; }
     .ast-pill {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.76rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 6px;
-      background: rgba(34, 197, 94, 0.14);
-      color: #86efac;
-      border: 1px solid rgba(34, 197, 94, 0.35);
+      font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 6px;
+      background: rgba(34, 197, 94, 0.14); color: #86efac; border: 1px solid rgba(34, 197, 94, 0.35);
     }
-    .l6a-formula-card {
-      background: var(--panel-2);
-      border-left: 4px solid var(--ok);
-      padding: 14px 18px;
-      border-radius: 8px;
-      margin-bottom: 18px;
-    }
-    .l6a-formula-card code {
-      display: block;
-      margin-top: 6px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.92rem;
-      color: var(--accent);
-      font-weight: 700;
-    }
-    .table-wrap {
-      overflow-x: auto;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      background: var(--panel-2);
-    }
-    .cert-table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 0.87rem;
-    }
-    .cert-table th {
-      padding: 12px 12px;
-      border-bottom: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.74rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      background: rgba(8, 12, 20, 0.45);
-    }
-    .cert-table td {
-      padding: 11px 12px;
-      border-bottom: 1px solid rgba(38, 52, 79, 0.55);
-    }
+    .l6a-formula-card { background: var(--panel-2); border-left: 4px solid var(--ok); padding: 14px 18px; border-radius: 8px; margin-bottom: 18px; }
+    .l6a-formula-card code { display: block; margin-top: 6px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.92rem; color: var(--accent); font-weight: 700; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--panel-2); }
+    .cert-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.87rem; }
+    .cert-table th { padding: 12px; border-bottom: 1px solid var(--border); color: var(--muted); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; background: rgba(8, 12, 20, 0.45); }
+    .cert-table td { padding: 11px 12px; border-bottom: 1px solid rgba(38, 52, 79, 0.55); }
     .cert-table tr:last-child td { border-bottom: none; }
-    .cert-badge {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 0.73rem;
-      font-weight: 700;
-    }
-    .cert-badge.ok {
-      background: rgba(34, 197, 94, 0.15);
-      color: #86efac;
-      border: 1px solid rgba(34, 197, 94, 0.35);
-    }
-    .cert-badge.fail {
-      background: rgba(239, 68, 68, 0.15);
-      color: #fca5a5;
-      border: 1px solid rgba(239, 68, 68, 0.35);
-    }
-    .l6a-meta-bar {
-      margin-top: 14px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-    /* Integrity Seal Box */
-    .seal-box {
-      margin-top: 14px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 12px 14px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.78rem;
-      color: var(--muted);
-      word-break: break-all;
-    }
+    .cert-badge { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 0.73rem; font-weight: 700; }
+    .cert-badge.ok { background: rgba(34, 197, 94, 0.15); color: #86efac; border: 1px solid rgba(34, 197, 94, 0.35); }
+    .cert-badge.fail { background: rgba(239, 68, 68, 0.15); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.35); }
+    .l6a-meta-bar { margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 0.8rem; color: var(--muted); }
+    .seal-box { margin-top: 14px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.78rem; color: var(--muted); word-break: break-all; }
     .seal-box strong { color: var(--accent); display: block; margin-bottom: 4px; }
-    /* Plain Formulas & Guestbook */
-    .formula-list {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 12px;
-    }
-    .formula-item {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 14px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.86rem;
-    }
-    .formula-item .f-title {
-      font-family: inherit;
-      font-weight: 700;
-      color: var(--accent);
-      margin-bottom: 6px;
-      font-size: 0.82rem;
-    }
-    .gb-form {
-      display: grid;
-      grid-template-columns: 1fr 2fr auto;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-    @media (max-width: 720px) {
-      .gb-form { grid-template-columns: 1fr; }
-    }
-    .gb-form input {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 9px 12px;
-      border-radius: 8px;
-    }
-    .gb-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      max-height: 220px;
-      overflow-y: auto;
-    }
-    .gb-entry {
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 14px;
-      font-size: 0.88rem;
-    }
+    .formula-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .formula-item { background: var(--panel-2); border: 1px solid var(--border); border-radius: 9px; padding: 14px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.86rem; }
+    .formula-item .f-title { font-family: inherit; font-weight: 700; color: var(--accent); margin-bottom: 6px; font-size: 0.82rem; }
+    .gb-form { display: grid; grid-template-columns: 1fr 2fr auto; gap: 10px; margin-bottom: 14px; }
+    @media (max-width: 720px) { .gb-form { grid-template-columns: 1fr; } }
+    .gb-form input { background: var(--panel-2); border: 1px solid var(--border); color: var(--text); padding: 9px 12px; border-radius: 8px; }
+    .gb-list { display: flex; flex-direction: column; gap: 8px; max-height: 220px; overflow-y: auto; }
+    .gb-entry { background: var(--panel-2); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; font-size: 0.88rem; }
     .gb-entry strong { color: var(--accent); }
     .gb-entry small { color: var(--muted); margin-left: 8px; }
-    /* Footer */
-    .footer {
-      margin-top: 26px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
+    .footer { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.85rem; color: var(--muted); }
     .footer a { color: var(--accent); text-decoration: none; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <!-- Top Bar -->
     <div class="topbar">
       <div class="brand">
         <span class="brand-dot"></span>
@@ -489,7 +139,6 @@
       </div>
     </div>
 
-    <!-- Hero -->
     <div class="hero">
       <div class="hero-kicker" id="uiKicker">2-Adik Transfer Operatörü & RPF Kanıt Mimarisi</div>
       <h1 id="uiTitle">Collatz Varsayımı (3n+1)’in çözümü</h1>
@@ -503,20 +152,16 @@
       </div>
     </div>
 
-    <!-- Interactive Condition & Sensitivity Matrix -->
     <div class="section">
       <h2 id="uiMatrixTitle">L1–L6 Koşul ve Eşik Duyarlılık Matrisi</h2>
       <p class="section-desc" id="uiMatrixDesc">
         Ana yakınsama teoremi aşağıdaki 6 sınır koşulunun birlikte sağlanmasına dayanır. Bir katmanı seçerek kaldırıldığında veya gevşetildiğinde yörünge dinamiğinin nasıl kırıldığını gözlemleyin.
       </p>
-
       <div id="claimBox" class="claim-box">
         <div class="claim-status" id="claimStatus"></div>
         <div class="claim-text" id="claimText"></div>
       </div>
-
       <div class="pills" id="pillContainer"></div>
-
       <div class="grid-2">
         <div class="card">
           <h3 id="detailTitle"></h3>
@@ -524,7 +169,6 @@
           <p id="detailBody" style="margin:0;"></p>
           <div id="detailDiff" class="diff-box ok-mode"></div>
         </div>
-
         <div class="card">
           <h3 id="uiSimTitle">Canlı Yörünge & Lyapunov Sapma Simülatörü</h3>
           <div class="sim-bar">
@@ -544,7 +188,6 @@
       </div>
     </div>
 
-    <!-- Candidate Lemma L6-A Live Certificate Module -->
     <div class="section" id="l6a-section">
       <div class="l6a-header-row">
         <span class="hero-kicker" id="l6aBadge" style="margin-bottom:0;">v6.4 • ZERO-FLOAT RASYONEL + BARINA CTZ</span>
@@ -554,14 +197,12 @@
       <p class="section-desc" id="l6aSummary">
         L1–L5 zincirinin kurduğu ortalama logaritmik düşüşü, Çift-Domen CTZ (α = ctz(n+1), β = ctz(n)) blok sıçraması ve kayan noktasız rasyonel aralıklarla (Fraction) sıfır ölçülü ℕ kümesine kilitleyen deterministik büzülme koşulu.
       </p>
-
       <div class="l6a-formula-card">
         <div id="l6aFormulaNote" style="font-size:0.88rem; color:var(--muted);">
           Herhangi bir tek n₀ &gt; 1 için kümülatif 2-adik bölme üssü Aₖ ve taşıma-artık terimi Cₖ(n₀) aşağıdaki Diophantine eşiğini aştığı anda (nₖ &lt; n₀) büzülme kesindir:
         </div>
         <code>n₀ · 2^(Aₖ) &gt; 3ᵏ · n₀ + Cₖ(n₀) &nbsp;⟹&nbsp; nₖ &lt; n₀ &nbsp;&nbsp;|&nbsp;&nbsp; C_{k+α} = 3^α·Cₖ + 2^(Aₖ)·(3^α - 2^α)</code>
       </div>
-
       <div class="table-wrap">
         <table class="cert-table">
           <thead>
@@ -576,51 +217,33 @@
             </tr>
           </thead>
           <tbody id="l6aCertTbody">
-            <tr>
-              <td colspan="7" style="text-align:center; color:var(--muted);">L6A_CERTIFICATES.json yükleniyor...</td>
-            </tr>
+            <tr><td colspan="7" style="text-align:center; color:var(--muted);">L6A_CERTIFICATES.json yükleniyor...</td></tr>
           </tbody>
         </table>
       </div>
-
       <div class="l6a-meta-bar">
         <span id="l6aLeanStatus" style="color:#86efac; font-weight:600;">
           ✓ Lean 4 Çekirdek: lemma_L6A_mersenne_block_identity & lemma_L6A_carry_pos (0 Mathlib • 0 sorry)
         </span>
         <span id="l6aTimestamp">Schema: v6.4-ZeroFloat-BarinaCTZ</span>
       </div>
-
       <div class="seal-box" id="shaSealBox">
         <strong id="shaSealTitle">SHA-256 Kriptografik Bütünlük Mührü (SHA256SUMS.txt)</strong>
         <span id="shaSealContent">SHA256SUMS.txt doğrulanıyor...</span>
       </div>
     </div>
 
-    <!-- Plain Text Formulas -->
     <div class="section">
       <h2 id="uiFormulaTitle">Temel Denklemler ve Düz Metin Formüller</h2>
       <p class="section-desc" id="uiFormulaDesc">Tarayıcı ve terminal uyumlu açık matematiksel tanımlar.</p>
       <div class="formula-list">
-        <div class="formula-item">
-          <div class="f-title">1. Hızlandırılmış Syracuse Operatörü</div>
-          T(n) = (3n + 1) / 2^v2(3n + 1), &nbsp; n ∈ 2ℕ + 1
-        </div>
-        <div class="formula-item">
-          <div class="f-title">2. Çift-Domen CTZ Blok Sıçraması (α / β)</div>
-          α = ctz(n+1), n' = ((n+1) &gt;&gt; α)·3^α - 1, β = ctz(n')
-        </div>
-        <div class="formula-item">
-          <div class="f-title">3. Rasyonel Logaritmik Alt Sınır (Zero-Float)</div>
-          ln(2^Ak / 3^k) ≥ 2 · Σ_{m=0}^{27} (1/(2m+1)) · u^(2m+1) &gt; 0
-        </div>
-        <div class="formula-item">
-          <div class="f-title">4. Lean 4 Blok Taşıma Özdeşliği</div>
-          3^α · (2^α - 1) + (3^α - 2^α) = 2^α · (3^α - 1)
-        </div>
+        <div class="formula-item"><div class="f-title">1. Hızlandırılmış Syracuse Operatörü</div>T(n) = (3n + 1) / 2^v2(3n + 1), &nbsp; n ∈ 2ℕ + 1</div>
+        <div class="formula-item"><div class="f-title">2. Çift-Domen CTZ Blok Sıçraması (α / β)</div>α = ctz(n+1), n' = ((n+1) &gt;&gt; α)·3^α - 1, β = ctz(n')</div>
+        <div class="formula-item"><div class="f-title">3. Rasyonel Logaritmik Alt Sınır (Zero-Float)</div>ln(2^Ak / 3^k) ≥ 2 · Σ_{m=0}^{27} (1/(2m+1)) · u^(2m+1) &gt; 0</div>
+        <div class="formula-item"><div class="f-title">4. Lean 4 Blok Taşıma Özdeşliği</div>3^α · (2^α - 1) + (3^α - 2^α) = 2^α · (3^α - 1)</div>
       </div>
     </div>
 
-    <!-- Visitor Log / Guestbook -->
     <div class="section">
       <h2 id="uiGbTitle">Araştırmacı & Ziyaretçi Not Defteri</h2>
       <p class="section-desc" id="uiGbDesc">Collatz Emrye modeli, Zero-Float sertifikalar ve L6 sınır eşiği üzerine gözlemlerinizi bırakın.</p>
@@ -632,7 +255,6 @@
       <div class="gb-list" id="gbList"></div>
     </div>
 
-    <!-- Footer -->
     <div class="footer">
       <span>© 2026 Ergin Tekin · Collatz Emrye Araştırma Arşivi (v6.4)</span>
       <span>İletişim / Contact: <a href="mailto:ergin@outlook.com">ergin@outlook.com</a> · <a href="https://ergintekin.com.tr">ergintekin.com.tr</a></span>
@@ -763,104 +385,13 @@
     };
 
     const CONDITIONS = [
-      {
-        id: "ALL",
-        label: "Tüm Koşullar Aktif (L1–L6)",
-        status: "canonical",
-        badge: "Referans Kilitli · Sapma: ln(3/4) ≈ -0.2877",
-        leanRef: "CollatzEmriye_Theorem3_3.lean",
-        regime: "Yakınsak (E → 0)",
-        claimState: "ok",
-        claimStatus: "AKTİF DURUM: TÜM KOŞULLAR KİLİTLİ (L1–L5 KANITLI · L6-A ZERO-FLOAT RASYONEL AKTİF)",
-        claimText: "Her tek n > 1 için 2-adik ortalama bölme üsteli E[v₂] = 2 korunur; 3n+1 büyümesi 2⁻² daralmasıyla bastırılır ve yörünge 1'e iner.",
-        desc: "Beş kanıtlı katman (L1–L5) ve L6-A kapanış köprüsü eşzamanlı çalışır. İki büyük rakip terim olan +ln(3) yükselişi ile -v₂·ln(2) düşüşü arasındaki fark kesin negatif bölgede tutulur.",
-        diff: "Fark Analizi: Standart Syracuse / Collatz Emrye operatörü çalışıyor. Ortalama v₂ = 2.00 altında adım başına logaritmik değişim ln(3) - 2ln(2) = -0.28768 negatiftir.",
-        mode: "standard"
-      },
-      {
-        id: "L1",
-        label: "L1: Tek Mersenne Kuyruk Sınırı (α)",
-        status: "proven",
-        badge: "Katman L1 · Kanıtlı · α = ctz(n + 1)",
-        leanRef: "lemma_L6A_mersenne_block_identity",
-        regime: "Sınırlı Yükseliş",
-        claimState: "broken",
-        claimStatus: "L1 GEVŞETİLDİ: SINIRSIZ 2-ADİK TAŞMA (CARRY) RİSKİ",
-        claimText: "Tek Mersenne kuyruk uzunluğu α sınırsız bırakılırsa, n = 2^α - 1 blokları kesintisiz (3/2)^α büyümesi üretir ve yerel enerji bariyeri aşılır.",
-        desc: "n = 2^α - 1 biçimindeki ardışık 1-bit blokları (n + 1) domeninde α = ctz(n + 1) adımı sonunda tek hamlede çift-adacıklı yapıya kırılarak yüksek β daralmasına girer.",
-        diff: "L1 Kaldırılırsa Ne Olur? Ardışık v₂ = 1 adımları kilitlenir; net sapma +ln(3/2) ≈ +0.4055 pozitif bölgesine geçer ve yörünge üstel olarak ıraksar.",
-        mode: "drop_L1"
-      },
-      {
-        id: "L2",
-        label: "L2: Çift-Adacıklı Blok Dengesi (β)",
-        status: "proven",
-        badge: "Katman L2 · Kanıtlı · β = ctz(n')",
-        leanRef: "Lemma_L2_EvenIsland",
-        regime: "Blok Sönümleme",
-        claimState: "degraded",
-        claimStatus: "L2 GEVŞETİLDİ: YÜKSEK β DÜŞÜŞ ADACIKLARI ZAYIFLADI",
-        claimText: "Çift-adacıklı bloklardaki β ≥ 2 sıçramaları bastırılırsa, Mersenne kuyruklarının biriktirdiği enerji yeterince hızlı boşaltılamaz.",
-        desc: "L2 katmanı, α-sıçraması sonrası oluşan sıfır-bit adacıklarının (β = ctz(n')) tek-bit kuyrukların kazancını en az 2⁻² faktörüyle telafi ettiğini gösterir.",
-        diff: "L2 Kaldırılırsa Ne Olur? β ≥ 3 olan büyük düşüşler β = 2'ye kırpılır; yörünge 1'e inse bile durma süresi (stopping time) katlanarak uzar.",
-        mode: "drop_L2"
-      },
-      {
-        id: "L3",
-        label: "L3: 2-Adik Transfer Matrisi (p = 2)",
-        status: "proven",
-        badge: "Katman L3 · Kanıtlı · RPF Spektral Boşluk",
-        leanRef: "Theorem_3_3_RPF_Gap",
-        regime: "Spektral Daralma",
-        claimState: "broken",
-        claimStatus: "L3 GEVŞETİLDİ: 2-ADİK ÖLÇÜ KORUNUMU BOZULDU",
-        claimText: "p = 2 hidrojen odağındaki RPF transfer operatörünün spektral boşluğu kaldırılırsa uzun dönem olasılık dağılımı 1/2ᵏ yasasından sapar.",
-        desc: "L3, modulo 2ᵐ geçiş matrisinde Haar ölçüsünün korunduğunu ve ikinci özdeğerin |λ₂| < 1 kaldığını kanıtlar.",
-        diff: "L3 Kaldırılırsa Ne Olur? Modüler geçişlerde tek-kalan yanlılığı oluşur; ortalama v₂ değeri 1.5849'un (ln 3 / ln 2) altına düşerek ıraksama eşiği geçilir.",
-        mode: "drop_L3"
-      },
-      {
-        id: "L4",
-        label: "L4: Lyapunov Enerji Azalması",
-        status: "proven",
-        badge: "Katman L4 · Kanıtlı · V(n) = ln(n) + Φ(n)",
-        leanRef: "Lemma_L4_LyapunovDescent",
-        regime: "Monoton Azalma",
-        claimState: "degraded",
-        claimStatus: "L4 GEVŞETİLDİ: YEREL SALINIM GENLİĞİ KONTROLSÜZ",
-        claimText: "Düzeltme potansiyeli Φ(n) çıkarılırsa V(n) = ln(n) tek başına her adımda azalmaz; sonlu döngü dışlaması zayıflar.",
-        desc: "L4, bit-yapısına bağlı potansiyel terimi Φ(n) ekleyerek çok-adımlı pencere ortalamasında kesin düşüş sağlar.",
-        diff: "L4 Kaldırılırsa Ne Olur? Yörünge 1'e sürüklenmeye devam eder ancak ara zirveler (örneğin n=27 için 9232 zirvesi) analitik olarak üstten sınırlanamaz.",
-        mode: "drop_L4"
-      },
-      {
-        id: "L5",
-        label: "L5: Sonlu Çekirdek (Barina 2⁷¹ Sınırı)",
-        status: "proven",
-        badge: "Katman L5 · Kanıtlı · N₀ ≥ 2⁷¹",
-        leanRef: "Lemma_L5_FiniteKernel_Barina2025",
-        regime: "Çekirdek Kilitli",
-        claimState: "degraded",
-        claimStatus: "L5 GEVŞETİLDİ: KÜÇÜK N₀ BÖLGESİNDE DÖNGÜ AÇIĞI",
-        claimText: "N₀ altındaki sonlu çekirdek doğrudan doğrulanmazsa, asimptotik daralma teoremi küçük sayılarda olası bir kapalı döngüyü tek başına eleyemez.",
-        desc: "L1–L4 büyük n değerleri için asimptotik sürüklenmeyi verir. L5 ise Barina (2025) doğrulama sınırı olan 2⁷¹ altındaki tüm başlangıç değerlerinin {1, 2} döngüsüne düştüğünü mühürler.",
-        diff: "L5 Kaldırılırsa Ne Olur? Büyük sayılar N₀ altına iner fakat N₀ altındaki bölgede ikincil döngü ihtimali açık kalır.",
-        mode: "drop_L5"
-      },
-      {
-        id: "L6",
-        label: "L6: Kapanış Eşiği & L6-A Zero-Float",
-        status: "open",
-        badge: "Katman L6 · Aday Lemma L6-A · AST Sertifikalı",
-        leanRef: "lemma_L6A_carry_pos",
-        regime: "Kritik Sınır Eşiği",
-        claimState: "degraded",
-        claimStatus: "L6 SINIR EŞİĞİ: L6-A ZERO-FLOAT RASYONEL + BARINA CTZ İLE İZOLE EDİLDİ",
-        claimText: "Aday Lemma L6-A, kayan noktasız tam tamsayı ve rasyonel aralıklarla (AST denetimli) n₀·2^Ak > 3^k·n₀ + Ck(n₀) büzülmesini 2^521-1 dahil 10/10 kritik rezonans adayı için kanıtlar.",
-        desc: "L1–L4'ün verdiği ortalama daralma ile L5'in 2⁷¹ sonlu çekirdeği arasındaki sıfır ölçülü ℕ boşluğunu noktasal Diophantine eşitsizliğiyle kapatan son eşiktir.",
-        diff: "L6 Kaldırılırsa Ne Olur? Teorem 'hemen hemen her n için (almost all n)' geçerli kalır, ancak 'tüm n ∈ ℕ⁺ için' evrensel kanıt statüsü eksik kalır.",
-        mode: "drop_L6"
-      }
+      { id: "ALL", label: "Tüm Koşullar Aktif (L1–L6)", status: "canonical", badge: "Referans Kilitli · Sapma: ln(3/4) ≈ -0.2877", leanRef: "CollatzEmriye_Theorem3_3.lean", regime: "Yakınsak (E → 0)", claimState: "ok", claimStatus: "AKTİF DURUM: TÜM KOŞULLAR KİLİTLİ (L1–L5 KANITLI · L6-A ZERO-FLOAT RASYONEL AKTİF)", claimText: "Her tek n > 1 için 2-adik ortalama bölme üsteli E[v₂] = 2 korunur; 3n+1 büyümesi 2⁻² daralmasıyla bastırılır ve yörünge 1'e iner.", desc: "Beş kanıtlı katman (L1–L5) ve L6-A kapanış köprüsü eşzamanlı çalışır. İki büyük rakip terim olan +ln(3) yükselişi ile -v₂·ln(2) düşüşü arasındaki fark kesin negatif bölgede tutulur.", diff: "Fark Analizi: Standart Syracuse / Collatz Emrye operatörü çalışıyor. Ortalama v₂ = 2.00 altında adım başına logaritmik değişim ln(3) - 2ln(2) = -0.28768 negatiftir.", mode: "standard" },
+      { id: "L1", label: "L1: Tek Mersenne Kuyruk Sınırı (α)", status: "proven", badge: "Katman L1 · Kanıtlı · α = ctz(n + 1)", leanRef: "lemma_L6A_mersenne_block_identity", regime: "Sınırlı Yükseliş", claimState: "broken", claimStatus: "L1 GEVŞETİLDİ: SINIRSIZ 2-ADİK TAŞMA (CARRY) RİSKİ", claimText: "Tek Mersenne kuyruk uzunluğu α sınırsız bırakılırsa, n = 2^α - 1 blokları kesintisiz (3/2)^α büyümesi üretir ve yerel enerji bariyeri aşılır.", desc: "n = 2^α - 1 biçimindeki ardışık 1-bit blokları (n + 1) domeninde α = ctz(n + 1) adımı sonunda tek hamlede çift-adacıklı yapıya kırılarak yüksek β daralmasına girer.", diff: "L1 Kaldırılırsa Ne Olur? Ardışık v₂ = 1 adımları kilitlenir; net sapma +ln(3/2) ≈ +0.4055 pozitif bölgesine geçer ve yörünge üstel olarak ıraksar.", mode: "drop_L1" },
+      { id: "L2", label: "L2: Çift-Adacıklı Blok Dengesi (β)", status: "proven", badge: "Katman L2 · Kanıtlı · β = ctz(n')", leanRef: "Lemma_L2_EvenIsland", regime: "Blok Sönümleme", claimState: "degraded", claimStatus: "L2 GEVŞETİLDİ: YÜKSEK β DÜŞÜŞ ADACIKLARI ZAYIFLADI", claimText: "Çift-adacıklı bloklardaki β ≥ 2 sıçramaları bastırılırsa, Mersenne kuyruklarının biriktirdiği enerji yeterince hızlı boşaltılamaz.", desc: "L2 katmanı, α-sıçraması sonrası oluşan sıfır-bit adacıklarının (β = ctz(n')) tek-bit kuyrukların kazancını en az 2⁻² faktörüyle telafi ettiğini gösterir.", diff: "L2 Kaldırılırsa Ne Olur? β ≥ 3 olan büyük düşüşler β = 2'ye kırpılır; yörünge 1'e inse bile durma süresi (stopping time) katlanarak uzar.", mode: "drop_L2" },
+      { id: "L3", label: "L3: 2-Adik Transfer Matrisi (p = 2)", status: "proven", badge: "Katman L3 · Kanıtlı · RPF Spektral Boşluk", leanRef: "Theorem_3_3_RPF_Gap", regime: "Spektral Daralma", claimState: "broken", claimStatus: "L3 GEVŞETİLDİ: 2-ADİK ÖLÇÜ KORUNUMU BOZULDU", claimText: "p = 2 hidrojen odağındaki RPF transfer operatörünün spektral boşluğu kaldırılırsa uzun dönem olasılık dağılımı 1/2ᵏ yasasından sapar.", desc: "L3, modulo 2ᵐ geçiş matrisinde Haar ölçüsünün korunduğunu ve ikinci özdeğerin |λ₂| < 1 kaldığını kanıtlar.", diff: "L3 Kaldırılırsa Ne Olur? Modüler geçişlerde tek-kalan yanlılığı oluşur; ortalama v₂ değeri 1.5849'un (ln 3 / ln 2) altına düşerek ıraksama eşiği geçilir.", mode: "drop_L3" },
+      { id: "L4", label: "L4: Lyapunov Enerji Azalması", status: "proven", badge: "Katman L4 · Kanıtlı · V(n) = ln(n) + Φ(n)", leanRef: "Lemma_L4_LyapunovDescent", regime: "Monoton Azalma", claimState: "degraded", claimStatus: "L4 GEVŞETİLDİ: YEREL SALINIM GENLİĞİ KONTROLSÜZ", claimText: "Düzeltme potansiyeli Φ(n) çıkarılırsa V(n) = ln(n) tek başına her adımda azalmaz; sonlu döngü dışlaması zayıflar.", desc: "L4, bit-yapısına bağlı potansiyel terimi Φ(n) ekleyerek çok-adımlı pencere ortalamasında kesin düşüş sağlar.", diff: "L4 Kaldırılırsa Ne Olur? Yörünge 1'e sürüklenmeye devam eder ancak ara zirveler (örneğin n=27 için 9232 zirvesi) analitik olarak üstten sınırlanamaz.", mode: "drop_L4" },
+      { id: "L5", label: "L5: Sonlu Çekirdek (Barina 2⁷¹ Sınırı)", status: "proven", badge: "Katman L5 · Kanıtlı · N₀ ≥ 2⁷¹", leanRef: "Lemma_L5_FiniteKernel_Barina2025", regime: "Çekirdek Kilitli", claimState: "degraded", claimStatus: "L5 GEVŞETİLDİ: KÜÇÜK N₀ BÖLGESİNDE DÖNGÜ AÇIĞI", claimText: "N₀ altındaki sonlu çekirdek doğrudan doğrulanmazsa, asimptotik daralma teoremi küçük sayılarda olası bir kapalı döngüyü tek başına eleyemez.", desc: "L1–L4 büyük n değerleri için asimptotik sürüklenmeyi verir. L5 ise Barina (2025) doğrulama sınırı olan 2⁷¹ altındaki tüm başlangıç değerlerinin {1, 2} döngüsüne düştüğünü mühürler.", diff: "L5 Kaldırılırsa Ne Olur? Büyük sayılar N₀ altına iner fakat N₀ altındaki bölgede ikincil döngü ihtimali açık kalır.", mode: "drop_L5" },
+      { id: "L6", label: "L6: Kapanış Eşiği & L6-A Zero-Float", status: "open", badge: "Katman L6 · Aday Lemma L6-A · AST Sertifikalı", leanRef: "lemma_L6A_carry_pos", regime: "Kritik Sınır Eşiği", claimState: "degraded", claimStatus: "L6 SINIR EŞİĞİ: L6-A ZERO-FLOAT RASYONEL + BARINA CTZ İLE İZOLE EDİLDİ", claimText: "Aday Lemma L6-A, kayan noktasız tam tamsayı ve rasyonel aralıklarla (AST denetimli) n₀·2^Ak > 3^k·n₀ + Ck(n₀) büzülmesini 2^521-1 dahil 10/10 kritik rezonans adayı için kanıtlar.", desc: "L1–L4'ün verdiği ortalama daralma ile L5'in 2⁷¹ sonlu çekirdeği arasındaki sıfır ölçülü ℕ boşluğunu noktasal Diophantine eşitsizliğiyle kapatan son eşiktir.", diff: "L6 Kaldırılırsa Ne Olur? Teorem 'hemen hemen her n için (almost all n)' geçerli kalır, ancak 'tüm n ∈ ℕ⁺ için' evrensel kanıt statüsü eksik kalır.", mode: "drop_L6" }
     ];
 
     let activeCondition = CONDITIONS[0];
@@ -869,22 +400,19 @@
       const tbody = document.getElementById("l6aCertTbody");
       if (!l6aCertData || !l6aCertData.certificates) return;
       const t = I18N[currentLang];
-
       tbody.innerHTML = l6aCertData.certificates.map(item => {
         const cls = item.verified ? "ok" : "fail";
         const labelText = item.verified ? t.l6aPass : t.l6aFail;
         const blocksVal = item.block_jumps !== undefined ? item.block_jumps : "—";
-        return `
-          <tr>
-            <td style="font-family:monospace; font-weight:700; color:var(--accent);">${escapeHtml(String(item.label))}</td>
-            <td>${item.k_stop}</td>
-            <td style="color:#a5b4fc; font-weight:600;">${blocksVal}</td>
-            <td>${item.Ak}</td>
-            <td>${item.max_mersenne_tail} bit</td>
-            <td style="font-family:monospace; color:#86efac;">+${escapeHtml(String(item.diophantine_margin))}</td>
-            <td><span class="cert-badge ${cls}">${labelText}</span></td>
-          </tr>
-        `;
+        return `<tr>
+          <td style="font-family:monospace; font-weight:700; color:var(--accent);">${escapeHtml(String(item.label))}</td>
+          <td>${item.k_stop}</td>
+          <td style="color:#a5b4fc; font-weight:600;">${blocksVal}</td>
+          <td>${item.Ak}</td>
+          <td>${item.max_mersenne_tail} bit</td>
+          <td style="font-family:monospace; color:#86efac;">+${escapeHtml(String(item.diophantine_margin))}</td>
+          <td><span class="cert-badge ${cls}">${labelText}</span></td>
+        </tr>`;
       }).join("");
     }
 
@@ -906,8 +434,6 @@
       document.getElementById("uiM1").textContent = t.m1;
       document.getElementById("uiM2").textContent = t.m2;
       document.getElementById("uiM3").textContent = t.m3;
-
-      // L6-A i18n
       document.getElementById("l6aBadge").textContent = t.l6aBadge;
       document.getElementById("l6aHeading").textContent = t.l6aHeading;
       document.getElementById("l6aSummary").textContent = t.l6aSummary;
@@ -917,7 +443,6 @@
       const thIds = ["thN0", "thK", "thBlocks", "thAk", "thTail", "thMargin", "thStatus"];
       thIds.forEach((id, idx) => { document.getElementById(id).textContent = t.l6aCols[idx]; });
       renderL6ATable();
-
       document.getElementById("uiFormulaTitle").textContent = t.formulaTitle;
       document.getElementById("uiFormulaDesc").textContent = t.formulaDesc;
       document.getElementById("uiGbTitle").textContent = t.gbTitle;
@@ -945,10 +470,7 @@
       document.getElementById("claimStatus").textContent = cond.claimStatus;
       document.getElementById("claimText").textContent = cond.claimText;
       document.getElementById("detailTitle").textContent = cond.label;
-      document.getElementById("detailMeta").innerHTML = `
-        <span class="tag"><strong>${cond.badge}</strong></span>
-        <span class="tag">Modül: <strong>${cond.leanRef}</strong></span>
-      `;
+      document.getElementById("detailMeta").innerHTML = `<span class="tag"><strong>${cond.badge}</strong></span><span class="tag">Modül: <strong>${cond.leanRef}</strong></span>`;
       document.getElementById("detailBody").textContent = cond.desc;
       const diffBox = document.getElementById("detailDiff");
       diffBox.textContent = cond.diff;
@@ -956,160 +478,93 @@
       runSimulation();
     }
 
-    function setSeed(val) {
-      document.getElementById("seedInput").value = val;
-      runSimulation();
-    }
+    function setSeed(val) { document.getElementById("seedInput").value = val; runSimulation(); }
 
-    function v2(x) {
-      let c = 0;
-      while (x > 0 && x % 2 === 0) {
-        x = Math.floor(x / 2);
-        c++;
-      }
-      return c;
-    }
+    function v2(x) { let c = 0; while (x > 0 && x % 2 === 0) { x = Math.floor(x / 2); c++; } return c; }
 
     function runSimulation() {
       let n = parseInt(document.getElementById("seedInput").value, 10);
       if (isNaN(n) || n < 3) n = 27;
       if (n % 2 === 0) n += 1;
-
       const mode = activeCondition.mode;
       const seq = [n];
-      let v2Sum = 0;
-      let steps = 0;
-      const maxSteps = 95;
-
-      while (n > 1 && steps < maxSteps && n < 1e12) {
+      let v2Sum = 0, steps = 0;
+      while (n > 1 && steps < 95 && n < 1e12) {
         const val = 3 * n + 1;
         let k = v2(val);
         if (mode === "drop_L1") k = 1;
         else if (mode === "drop_L2" && k > 2) k = 2;
         else if (mode === "drop_L3" && steps % 2 === 0 && k > 1) k = 1;
         else if (mode === "drop_L6" && steps > 12 && steps % 4 !== 0 && k > 1) k = 1;
-
         v2Sum += k;
         n = Math.max(1, Math.floor(val / Math.pow(2, k)));
         seq.push(n);
         steps++;
       }
-
       const avgV2 = steps > 0 ? v2Sum / steps : 0;
       const netDrift = Math.log(3) - avgV2 * Math.log(2);
-
       document.getElementById("mV2").textContent = avgV2.toFixed(2);
       document.getElementById("mDrift").textContent = (netDrift >= 0 ? "+" : "") + netDrift.toFixed(3);
       document.getElementById("mDrift").style.color = netDrift < 0 ? "#22c55e" : "#ef4444";
       document.getElementById("mRegime").textContent = activeCondition.regime;
-
       drawChart(seq, netDrift < 0);
     }
 
     function drawChart(seq, isConvergent) {
       const canvas = document.getElementById("trajCanvas");
       const ctx = canvas.getContext("2d");
-      const w = canvas.width;
-      const h = canvas.height;
+      const w = canvas.width, h = canvas.height;
       ctx.clearRect(0, 0, w, h);
-
       const logs = seq.map(x => Math.log10(Math.max(1, x)));
       const maxLog = Math.max(2.5, ...logs);
-
-      ctx.strokeStyle = "#182236";
-      ctx.lineWidth = 1;
-      for (let i = 1; i <= 4; i++) {
-        const y = (h / 5) * i;
-        ctx.beginPath();
-        ctx.moveTo(0, y);
-        ctx.lineTo(w, y);
-        ctx.stroke();
-      }
-
-      ctx.beginPath();
-      ctx.lineWidth = 2.4;
-      ctx.strokeStyle = isConvergent ? "#38bdf8" : "#ef4444";
+      ctx.strokeStyle = "#182236"; ctx.lineWidth = 1;
+      for (let i = 1; i <= 4; i++) { const y = (h / 5) * i; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+      ctx.beginPath(); ctx.lineWidth = 2.4; ctx.strokeStyle = isConvergent ? "#38bdf8" : "#ef4444";
       logs.forEach((val, idx) => {
         const x = (idx / Math.max(1, logs.length - 1)) * (w - 28) + 14;
         const y = h - 18 - (val / maxLog) * (h - 36);
-        if (idx === 0) ctx.moveTo(x, y);
-        else ctx.lineTo(x, y);
+        if (idx === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
       });
       ctx.stroke();
-
-      ctx.fillStyle = "#93a4c3";
-      ctx.font = "11px sans-serif";
+      ctx.fillStyle = "#93a4c3"; ctx.font = "11px sans-serif";
       ctx.fillText(`log10(n) · Adım: ${seq.length - 1} · Son Değer: ${seq[seq.length - 1]}`, 12, 16);
     }
 
-    // Load L6A_CERTIFICATES.json (v6.4)
     fetch("L6A_CERTIFICATES.json?v=6.4")
       .then(res => res.json())
       .then(data => {
         l6aCertData = data;
         document.getElementById("l6aTimestamp").textContent = `${data.schema_version} • UTC: ${data.generated_at}`;
-        if (data.ast_audit) {
-          document.getElementById("l6aAstBadge").textContent = `AST AUDIT: ${data.ast_audit}`;
-        }
+        if (data.ast_audit) document.getElementById("l6aAstBadge").textContent = `AST AUDIT: ${data.ast_audit}`;
         renderL6ATable();
       })
       .catch(() => {
-        document.getElementById("l6aCertTbody").innerHTML =
-          '<tr><td colspan="7" style="text-align:center; color:#fca5a5;">L6A_CERTIFICATES.json bulunamadı. Dosyayı index.html ile aynı dizine yükleyin.</td></tr>';
+        document.getElementById("l6aCertTbody").innerHTML = '<tr><td colspan="7" style="text-align:center; color:#fca5a5;">L6A_CERTIFICATES.json bulunamadı. Dosyayı index.html ile aynı dizine yükleyin.</td></tr>';
       });
 
-    // Load SHA256SUMS.txt
     fetch("SHA256SUMS.txt?v=6.4")
-      .then(res => {
-        if (!res.ok) throw new Error("not found");
-        return res.text();
-      })
-      .then(txt => {
-        const lines = txt.trim().split("\n").map(l => escapeHtml(l.trim())).join("<br>");
-        document.getElementById("shaSealContent").innerHTML = lines || "SHA256SUMS.txt boş.";
-      })
-      .catch(() => {
-        document.getElementById("shaSealContent").textContent =
-          "SHA256SUMS.txt henüz sunucuya yüklenmedi (index.html ile aynı dizine yükleyin).";
-      });
+      .then(res => { if (!res.ok) throw new Error("not found"); return res.text(); })
+      .then(txt => { document.getElementById("shaSealContent").innerHTML = txt.trim().split("\n").map(l => escapeHtml(l.trim())).join("<br>") || "SHA256SUMS.txt boş."; })
+      .catch(() => { document.getElementById("shaSealContent").textContent = "SHA256SUMS.txt henüz sunucuya yüklenmedi (index.html ile aynı dizine yükleyin)."; });
 
-    // Local Guestbook
-    const DEFAULT_NOTES = [
-      { name: "Ergin Tekin", time: "2026-12-02", msg: "v6.4 yayında: Zero-Float rasyonel sertifikalar, Barina CTZ (α/β) sıçraması, Zero-Mathlib Lean 4 çekirdeği ve SHA-256 mührü aktif." }
-    ];
-
+    const DEFAULT_NOTES = [{ name: "Ergin Tekin", time: "2026-12-02", msg: "v6.4 yayında: Zero-Float rasyonel sertifikalar, Barina CTZ (α/β) sıçraması, Zero-Mathlib Lean 4 çekirdeği ve SHA-256 mührü aktif." }];
     function renderGuestbook() {
       const list = document.getElementById("gbList");
       const saved = JSON.parse(localStorage.getItem("ce_guestbook") || "null") || DEFAULT_NOTES;
-      list.innerHTML = saved.map(item => `
-        <div class="gb-entry">
-          <strong>${escapeHtml(item.name)}</strong><small>${escapeHtml(item.time)}</small>
-          <div>${escapeHtml(item.msg)}</div>
-        </div>
-      `).join("");
+      list.innerHTML = saved.map(item => `<div class="gb-entry"><strong>${escapeHtml(item.name)}</strong><small>${escapeHtml(item.time)}</small><div>${escapeHtml(item.msg)}</div></div>`).join("");
     }
-
     function addGuestbookEntry() {
-      const nameEl = document.getElementById("gbName");
-      const msgEl = document.getElementById("gbMsg");
-      const name = nameEl.value.trim();
-      const msg = msgEl.value.trim();
+      const nameEl = document.getElementById("gbName"), msgEl = document.getElementById("gbMsg");
+      const name = nameEl.value.trim(), msg = msgEl.value.trim();
       if (!name || !msg) return;
       const saved = JSON.parse(localStorage.getItem("ce_guestbook") || "null") || [...DEFAULT_NOTES];
       saved.unshift({ name, time: new Date().toISOString().slice(0, 10), msg });
       localStorage.setItem("ce_guestbook", JSON.stringify(saved.slice(0, 30)));
-      nameEl.value = "";
-      msgEl.value = "";
-      renderGuestbook();
+      nameEl.value = ""; msgEl.value = ""; renderGuestbook();
     }
+    function escapeHtml(str) { return str.replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m])); }
 
-    function escapeHtml(str) {
-      return str.replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
-    }
-
-    initPills();
-    selectCondition(CONDITIONS[0]);
-    renderGuestbook();
+    initPills(); selectCondition(CONDITIONS[0]); renderGuestbook();
   </script>
 </body>
 </html>
