@@ -1,153 +1,207 @@
 {
-  "schema_version": "Collatz-Emriye-v6.4-ZeroFloat-BarinaCTZ",
-  "generated_at": "2026-12-02T10:52:48Z",
+  "schema_version": "v6.5-ZeroFloat-DeepMersenneCTZ",
+  "generated_at": "2026-12-02T11:49:13Z",
   "ast_audit": "PASS (0 float, 0 math)",
-  "languages": {
-    "tr": {
-      "title": "Collatz-Emriye L6-A Zero-Float Rasyonel Carry-Diophantine Sertifikası",
-      "status_pass": "DOĞRULANDI (ZERO-FLOAT RASYONEL KESİN)",
-      "status_fail": "BAŞARISIZ",
-      "desc": "n0 * 2^Ak > 3^k * n0 + Ck eşitsizliği Barina CTZ sıçraması ve sıfır-float rasyonel aralıkla doğrulandı."
-    },
-    "en": {
-      "title": "Collatz-Emriye L6-A Zero-Float Rational Carry-Diophantine Certificate",
-      "status_pass": "VERIFIED (ZERO-FLOAT RATIONAL EXACT)",
-      "status_fail": "FAILED",
-      "desc": "Inequality n0 * 2^Ak > 3^k * n0 + Ck verified via Barina CTZ and zero-float rational bounds."
-    },
-    "de": {
-      "title": "Collatz-Emriye L6-A Zero-Float Rationales Carry-Diophantine-Zertifikat",
-      "status_pass": "VERIFIZIERT (ZERO-FLOAT RATIONAL EXAKT)",
-      "status_fail": "FEHLGESCHLAGEN",
-      "desc": "Ungleichung n0 * 2^Ak > 3^k * n0 + Ck per Barina CTZ und Zero-Float-Intervall bestätigt."
-    },
-    "ru": {
-      "title": "Collatz-Emriye L6-A Рациональный сертификат Zero-Float Carry-Diophantine",
-      "status_pass": "ПОДТВЕРЖДЕНО (ZERO-FLOAT ТОЧНО)",
-      "status_fail": "ОШИБКА",
-      "desc": "Неравенство n0 * 2^Ak > 3^k * n0 + Ck подтверждено методом Barina CTZ без чисел с плавающей точкой."
-    }
-  },
+  "total_candidates": 18,
+  "verified_count": 18,
   "certificates": [
     {
-      "label": "27",
-      "n0_str": "27",
-      "verified": true,
+      "label": "27 (Classic Peak)",
+      "bit_length": 5,
       "k_stop": 37,
       "block_jumps": 15,
       "Ak": 59,
       "max_mersenne_tail": 6,
-      "Ck_bits": 60,
       "diophantine_margin": "0.24702897",
-      "zero_float_certified": true
+      "verified": true,
+      "elapsed_ms": 1
     },
     {
-      "label": "37",
-      "n0_str": "37",
-      "verified": true,
-      "k_stop": 1,
-      "block_jumps": 1,
-      "Ak": 4,
-      "max_mersenne_tail": 1,
-      "Ck_bits": 1,
-      "diophantine_margin": "1.67397643",
-      "zero_float_certified": true
-    },
-    {
-      "label": "57",
-      "n0_str": "57",
-      "verified": true,
-      "k_stop": 1,
-      "block_jumps": 1,
-      "Ak": 2,
-      "max_mersenne_tail": 1,
-      "Ck_bits": 1,
-      "diophantine_margin": "0.28768207",
-      "zero_float_certified": true
-    },
-    {
-      "label": "77",
-      "n0_str": "77",
-      "verified": true,
-      "k_stop": 1,
-      "block_jumps": 1,
-      "Ak": 3,
-      "max_mersenne_tail": 1,
-      "Ck_bits": 1,
-      "diophantine_margin": "0.98082925",
-      "zero_float_certified": true
-    },
-    {
-      "label": "2^19-1",
-      "n0_str": "524287",
-      "verified": true,
-      "k_stop": 35,
-      "block_jumps": 14,
-      "Ak": 58,
-      "max_mersenne_tail": 19,
-      "Ck_bits": 57,
-      "diophantine_margin": "1.75110636",
-      "zero_float_certified": true
-    },
-    {
-      "label": "2^31-1",
-      "n0_str": "2147483647",
-      "verified": true,
+      "label": "2^31 - 1 (M31)",
+      "bit_length": 31,
       "k_stop": 72,
       "block_jumps": 21,
       "Ak": 115,
       "max_mersenne_tail": 31,
-      "Ck_bits": 116,
       "diophantine_margin": "0.61184098",
-      "zero_float_certified": true
+      "verified": true,
+      "elapsed_ms": 2
     },
     {
-      "label": "2^61-1",
-      "n0_str": "2305843009213693951",
-      "verified": true,
+      "label": "2^61 - 1 (M61)",
+      "bit_length": 61,
       "k_stop": 128,
       "block_jumps": 38,
       "Ak": 203,
       "max_mersenne_tail": 61,
-      "Ck_bits": 204,
       "diophantine_margin": "0.08650470",
-      "zero_float_certified": true
+      "verified": true,
+      "elapsed_ms": 6
     },
     {
-      "label": "2^89-1",
-      "n0_str": "618970019642690137449562111",
+      "label": "2^71 + 2^35 - 1 (Barina Edge)",
+      "bit_length": 72,
+      "k_stop": 84,
+      "block_jumps": 23,
+      "Ak": 137,
+      "max_mersenne_tail": 35,
+      "diophantine_margin": "2.67771619",
       "verified": true,
+      "elapsed_ms": 3
+    },
+    {
+      "label": "2^89 - 1 (M89)",
+      "bit_length": 89,
       "k_stop": 273,
       "block_jumps": 83,
       "Ak": 437,
       "max_mersenne_tail": 89,
-      "Ck_bits": 435,
-      "diophantine_margin": "2.98363784",
-      "zero_float_certified": true
+      "diophantine_margin": "2.98395545",
+      "verified": true,
+      "elapsed_ms": 27
     },
     {
-      "label": "2^127-1",
-      "n0_str": "170141183460469231731687303715884105727",
+      "label": "2^107 - 1 (M107)",
+      "bit_length": 107,
+      "k_stop": 270,
+      "block_jumps": 82,
+      "Ak": 430,
+      "max_mersenne_tail": 107,
+      "diophantine_margin": "1.42796970",
       "verified": true,
+      "elapsed_ms": 22
+    },
+    {
+      "label": "2^127 - 1 (M127)",
+      "bit_length": 127,
       "k_stop": 295,
       "block_jumps": 82,
       "Ak": 468,
       "max_mersenne_tail": 127,
-      "Ck_bits": 469,
       "diophantine_margin": "0.30225534",
-      "zero_float_certified": true
+      "verified": true,
+      "elapsed_ms": 28
     },
     {
-      "label": "2^521-1",
-      "n0_str": "Mersenne(521)",
+      "label": "3^40 * 2^80 - 1 (Carry Stress)",
+      "bit_length": 144,
+      "k_stop": 188,
+      "block_jumps": 58,
+      "Ak": 298,
+      "max_mersenne_tail": 80,
+      "diophantine_margin": "0.01874953",
       "verified": true,
+      "elapsed_ms": 13
+    },
+    {
+      "label": "2^256 - 2^128 - 1 (Dual-Island)",
+      "bit_length": 256,
+      "k_stop": 350,
+      "block_jumps": 103,
+      "Ak": 555,
+      "max_mersenne_tail": 128,
+      "diophantine_margin": "0.18238417",
+      "verified": true,
+      "elapsed_ms": 39
+    },
+    {
+      "label": "2^521 - 1 (M521)",
+      "bit_length": 521,
       "k_stop": 1121,
       "block_jumps": 321,
       "Ak": 1779,
       "max_mersenne_tail": 521,
-      "Ck_bits": 1778,
       "diophantine_margin": "1.56445861",
-      "zero_float_certified": true
+      "verified": true,
+      "elapsed_ms": 309
+    },
+    {
+      "label": "2^607 - 1 (M607)",
+      "bit_length": 607,
+      "k_stop": 1401,
+      "block_jumps": 400,
+      "Ak": 2221,
+      "max_mersenne_tail": 607,
+      "diophantine_margin": "0.32407159",
+      "verified": true,
+      "elapsed_ms": 449
+    },
+    {
+      "label": "2^1279 - 1 (M1279)",
+      "bit_length": 1279,
+      "k_stop": 3081,
+      "block_jumps": 885,
+      "Ak": 4884,
+      "max_mersenne_tail": 1279,
+      "diophantine_margin": "0.50636846",
+      "verified": true,
+      "elapsed_ms": 1648
+    },
+    {
+      "label": "3^100 * 2^256 - 1 (Deep Carry)",
+      "bit_length": 415,
+      "k_stop": 535,
+      "block_jumps": 151,
+      "Ak": 848,
+      "max_mersenne_tail": 256,
+      "diophantine_margin": "0.03123467",
+      "verified": true,
+      "elapsed_ms": 86
+    },
+    {
+      "label": "2^2048 - 2^1024 - 1 (2K-Island)",
+      "bit_length": 2048,
+      "k_stop": 2417,
+      "block_jumps": 697,
+      "Ak": 3832,
+      "max_mersenne_tail": 1024,
+      "diophantine_margin": "0.79409419",
+      "verified": true,
+      "elapsed_ms": 1173
+    },
+    {
+      "label": "2^2203 - 1 (M2203)",
+      "bit_length": 2203,
+      "k_stop": 5243,
+      "block_jumps": 1527,
+      "Ak": 8310,
+      "max_mersenne_tail": 2203,
+      "diophantine_margin": "0.02884096",
+      "verified": true,
+      "elapsed_ms": 4365
+    },
+    {
+      "label": "2^3217 - 1 (M3217)",
+      "bit_length": 3217,
+      "k_stop": 7986,
+      "block_jumps": 2324,
+      "Ak": 12658,
+      "max_mersenne_tail": 3217,
+      "diophantine_margin": "0.33927422",
+      "verified": true,
+      "elapsed_ms": 9400
+    },
+    {
+      "label": "2^4253 - 1 (M4253)",
+      "bit_length": 4253,
+      "k_stop": 9889,
+      "block_jumps": 2836,
+      "Ak": 15674,
+      "max_mersenne_tail": 4253,
+      "diophantine_margin": "0.21198545",
+      "verified": true,
+      "elapsed_ms": 14079
+    },
+    {
+      "label": "2^4423 - 1 (M4423)",
+      "bit_length": 4423,
+      "k_stop": 11618,
+      "block_jumps": 3504,
+      "Ak": 18416,
+      "max_mersenne_tail": 4423,
+      "diophantine_margin": "1.32090744",
+      "verified": true,
+      "elapsed_ms": 20750
     }
   ]
 }
